@@ -1,5 +1,5 @@
 Current limitations of MEDIator:
-1. Still tied to Dicom data source, and the DICOM hierarchy of collections, patients, studies, and series (by using TCIA-SDK.jar).
+1. Still tied to DICOM data sources, and the DICOM hierarchy of collections, patients, studies, and series (by using TCIA-SDK.jar).
 2. Supports multiple data sources (such as caMicroscope, TCIA, S3 buckets, and local file systems). But the multi-data source support is a limited one in several aspects.
 
 * First, the REST API mostly exposes “Replicaset API” — which deals with creating replicasets from TCIA. The equally important “Integrator API” — which manages replicasets spanning multiple data sources, remain mostly a second-thought. 
